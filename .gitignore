@@ -1,5 +1,13 @@
-.env
+# Python cache
 __pycache__/
-.vscode/
-secAPI.env
 *.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env
+secApi.env
+
+# Editor files
+.vscode/
